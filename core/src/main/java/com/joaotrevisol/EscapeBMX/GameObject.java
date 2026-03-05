@@ -3,10 +3,6 @@ package com.joaotrevisol.EscapeBMX;
 import java.awt.Graphics;
 import java.awt.image.BufferedImage;
 
-/*
- * Classe base para TODOS os objetos do jogo.
- * Player, Police, Obstacle e Coin vão herdar dela.
- */
 public abstract class GameObject {
     // Posição do objeto na tela
     protected float x;
